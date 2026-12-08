@@ -1,75 +1,74 @@
-Concursos novos encontrados pelo radar da ICEAD em 07/12/2026:
+Concursos novos encontrados pelo radar da ICEAD em 08/12/2026:
 
 ## Prioridade: bancos públicos, INSS e professor em estado, Distrito Federal, capital ou município grande
 
-- **PCI Sudeste** · Unesp - Universidade Estadual Paulista · https://www.pciconcursos.com.br/noticias/unesp-sp-abre-7-concursos-para-professor-substituto-no-instituto-de-geociencias-e-ciencias-exatas
-- **PCI Sudeste** · Unesp - Universidade Estadual Paulista · https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concursos-publicos-para-cargos-de-professor-em-presidente-prudente
-- **PCI Sul** · UDESC - Fundação Universidade do Estado de Santa Catarina · https://www.pciconcursos.com.br/noticias/udesc-sc-abre-concurso-com-6-vagas-para-professores-doutores-e-salarios-de-ate-14232
-- **PCI Nordeste** · UEMA - Universidade Estadual do Maranhão · https://www.pciconcursos.com.br/noticias/uema-ma-abre-6-editais-com-32-vagas-para-professor-substituto
+- **PCI Sudeste** · Unesp - Universidade Estadual Paulista "Júlio de Mesquita Filho" · https://www.pciconcursos.com.br/noticias/unesp-araraquara-sp-abre-concurso-para-professor-substituto-no-instituto-de-quimica
+- **PCI Sul** · UNC - Universidade do Contestado · https://www.pciconcursos.com.br/noticias/unc-sc-abre-processo-seletivo-para-contratacao-de-10-professores-de-ensino-superior-em-mafra
+- **PCI Sul** · UNC - Universidade do Contestado · https://www.pciconcursos.com.br/noticias/unc-sc-abre-processo-seletivo-para-professor-de-ensino-superior-em-fisioterapia
+- **PCI Sul** · UNC - Universidade do Contestado · https://www.pciconcursos.com.br/noticias/unc-sc-abre-selecao-para-professores-de-medicina-em-diversas-disciplinas
+- **PCI Nordeste** · Prefeitura de Santa Maria da Vitória · https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-maria-da-vitoria-ba-abre-concurso-com-100-vagas-para-professores
+- **PCI Nordeste** · SEDUCE - Secretaria Municipal de Educação, Cultura e Esportes de Taquaritinga do Norte · https://www.pciconcursos.com.br/noticias/prefeitura-de-taquaritinga-do-norte-pe-abre-selecao-com-217-vagas-e-formacao-de-cadastro-reserva
+- **Diário municipal** · Vinhedo/SP · 2026-12-07 · Morais Prefeito Municipal SECRETARIA MUNICIPAL DE RECURSOS HUMANOS Prefeitura Municipal de Vinhedo Estado de São Paulo CONCURSO PÚBLICO N.º 03/2025 - EDITAL DE  · https://data.queridodiario.ok.org.br/3556701/2026-12-07/0cedb5f9d1860b1bcfefd6ace85a869c6d7f8c0c.pdf
 
 ## Professor (demais municípios)
 
-- **PCI Sudeste** · Prefeitura de Pederneiras · https://www.pciconcursos.com.br/noticias/prefeitura-de-pederneiras-sp-abre-processo-seletivo-para-professores-temporarios
-- **PCI Sudeste** · Prefeitura de Terra Roxa · https://www.pciconcursos.com.br/noticias/prefeitura-de-terra-roxa-sp-abre-processo-seletivo-para-professores-em-diversas-areas
-- **PCI Sudeste** · UFOP - Universidade Federal de Ouro Preto · https://www.pciconcursos.com.br/noticias/ufop-mg-abre-processo-seletivo-para-professor-substituto-de-quimica
-- **PCI Sudeste** · UFOP - Universidade Federal de Ouro Preto · https://www.pciconcursos.com.br/noticias/ufop-mg-abre-selecao-para-professor-substituto-com-salario-de-ate-8340
-- **PCI Sul** · IFPR - Instituto Federal do Paraná · https://www.pciconcursos.com.br/noticias/ifpr-pr-abre-selecao-para-professor-visitante-em-barracao
-- **PCI Sul** · IFSul - Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense · https://www.pciconcursos.com.br/noticias/ifsul-rs-abre-vaga-para-professor-substituto-no-campus-pelotas-visconde-da-graca
-- **PCI Sul** · IFC - Instituto Federal Catarinense · https://www.pciconcursos.com.br/noticias/ifc-sc-abre-processo-seletivo-para-professor-substituto-com-salario-de-ate-5037
-- **PCI Sul** · IFC - Instituto Federal Catarinense · https://www.pciconcursos.com.br/noticias/ifc-sc-abre-processo-seletivo-para-professor-substituto-de-medicina-veterinaria-em-araquari
-- **PCI Nordeste** · Secretaria Municipal de Educação de Anísio de Abreu · https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-anisio-de-abreu-pi-abre-processo-seletivo-para-professores
-- **PCI Nordeste** · UFPI - Universidade Federal do Piauí · https://www.pciconcursos.com.br/noticias/ufpi-pi-abre-processo-seletivo-para-professor-substituto-de-patologia
-- **PCI Nordeste** · Prefeitura de Capela · https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-se-abre-processo-seletivo-para-professores-de-nivel-superior
-- **PCI Norte** · Prefeitura de Coari · https://www.pciconcursos.com.br/noticias/prefeitura-de-coari-am-abre-selecao-com-centenas-de-vagas-para-professores
-- **Diário municipal** · Jaú/SP · 2026-12-07 · DEMANDA. PRAZO DE CREDENCIAMENTO: de 18 de dezembro de 2026, das 9:00 às 16:00 horas, até o dia 17 de dezembro de 2027, das 9:00 às 16:00 horas. O Edital estará · https://data.queridodiario.ok.org.br/3525300/2026-12-07/9dad2438c567b4c16a249bfd6547367f1c7e1417.pdf
-- **Diário municipal** · Macatuba/SP · 2026-12-07 · Municipal; CONSIDERANDO, ainda, o disposto no artigo 37, inciso III, da Constituição Federal de 1.988; CONSIDERANDO a lista de aprovados do Concurso Público Nº  · https://data.queridodiario.ok.org.br/3528007/2026-12-07/c930d0d2cc77f56dbd723f349ac9756c01141c2e.pdf
+- **PCI Sudeste** · FIEC - Fundação Indaiatubana de Educação e Cultura · https://www.pciconcursos.com.br/noticias/fiec-de-indaiatuba-sp-abre-selecao-para-professores-de-ensino-tecnico-em-diversas-areas
+- **PCI Sudeste** · IFTM - Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro · https://www.pciconcursos.com.br/noticias/iftm-mg-abre-processo-seletivo-para-professores-substitutos-em-patrocinio
+- **PCI Sudeste** · Prefeitura de Santa Teresa · https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-teresa-es-abre-selecao-para-reserva-de-professores-nao-habilitados
+- **PCI Sul** · Prefeitura de Monte Alegre dos Campos · https://www.pciconcursos.com.br/noticias/prefeitura-de-monte-alegre-dos-campos-rs-abre-selecao-para-contratacao-temporaria-de-3-professores-de-ensino-superior
+- **PCI Sul** · Prefeitura de Monte Alegre dos Campos · https://www.pciconcursos.com.br/noticias/prefeitura-de-monte-alegre-dos-campos-rs-abre-selecoes-para-professores-de-anos-finais
+- **PCI Sul** · Prefeitura de Monte Alegre dos Campos · https://www.pciconcursos.com.br/noticias/prefeitura-de-monte-alegre-dos-campos-rs-abre-23-vagas-para-professores
+- **PCI Sul** · Prefeitura de Correia Pinto · https://www.pciconcursos.com.br/noticias/prefeitura-de-correia-pinto-sc-retifica-concurso-com-vagas-para-professores-e-assistentes
+- **PCI Nordeste** · Secretaria Municipal da Educação de Canindé · https://www.pciconcursos.com.br/noticias/secretaria-municipal-da-educacao-de-caninde-ce-abre-selecao-para-cadastro-de-reserva-de-professores
+- **PCI Nordeste** · UFCA - Universidade Federal do Cariri · https://www.pciconcursos.com.br/noticias/ufca-ce-abre-concurso-para-professor-do-magisterio-superior-com-10-vagas-e-cadastro-reserva
+- **Diário municipal** · Votuporanga/SP · 2026-12-07 · ................................................................................................................................................ Edital de Notif · https://data.queridodiario.ok.org.br/3557105/2026-12-07/00a007dda4493501ff0cc28e67a742edc5b6a593.pdf
+- **Diário municipal** · Taubaté/SP · 2026-12-07 · IPMT ................. 67 Universidade de Taubaté - UNITAU ..................................... 68 Edital R-005/2026 - 2ª retificação ......................... · https://data.queridodiario.ok.org.br/3554102/2026-12-07/d7de7bed54cec113313ed9d19f4475618ec291e0.pdf
+- **Diário municipal** · Sertãozinho/SP · 2026-12-07 · AQUISIÇÃO DE SACOS PLÁSTICOS AZUIS PARA A SECRETARIA DE MEIO AMBIENTE E AGRICULTURA. DATA E HORA DA ABERTURA DA SESSÃO PÚBLICA: 18/12/2026, às 09h. O Edital est · https://data.queridodiario.ok.org.br/3551702/2026-12-07/e3536e78a9f4b3a10c2c3fc67419093941d05383.pdf
+- **Diário municipal** · Salto/SP · 2026-12-07 · CLASSE, provimento por CONCURSO P Ú B L I C O , v i a p r o c e s s o j u d i c i a l n º 1006413-49.2024.8.26.0526, classificação nº 46º do Edital nº 02/2023,  · https://data.queridodiario.ok.org.br/3545209/2026-12-07/184986a7a3a37cf6186a73a414f4ba412683fb85.pdf
+- **Diário municipal** · Rio Claro/SP · 2026-12-07 · ADMISSIONAIS ESPECÍFICOS, NECESSÁRIOS PARA A COMPROVAÇÃO DE QUE OS CANDIDATOS ESTÃO APTOS PARA ASSUMIREM AS POSIÇÕES EM QUE FOREM APROVADOS NO CONCURSO PÚBLICO  · https://data.queridodiario.ok.org.br/3543907/2026-12-07/2a9dce2df250f61a833b80d841e0d393f99220c4.pdf
 
 ## Outras áreas
 
-- **PCI Sudeste** · Prefeitura do Município de Itapetininga · https://www.pciconcursos.com.br/noticias/prefeitura-de-itapetininga-sp-abre-vagas-para-motorista-de-transporte-coletivo
-- **PCI Sudeste** · Prefeitura de Itupeva · https://www.pciconcursos.com.br/noticias/prefeitura-de-itupeva-sp-abre-concurso-para-72-vagas-mas-suspende-cronograma-por-decisao-do-tce-sp
-- **PCI Sudeste** · Prefeitura de Barão de Cocais · https://www.pciconcursos.com.br/noticias/prefeitura-de-barao-de-cocais-mg-abre-selecao-com-165-vagas-e-salarios-de-ate-8316
-- **PCI Sudeste** · Prefeitura de Carmo da Mata · https://www.pciconcursos.com.br/noticias/prefeitura-de-carmo-da-mata-mg-abre-processo-seletivo-com-salarios-de-ate-3233
-- **PCI Sudeste** · Prefeitura de Leandro Ferreira · https://www.pciconcursos.com.br/noticias/prefeitura-de-leandro-ferreira-mg-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-7159
-- **PCI Sudeste** · Prefeitura de Vespasiano · https://www.pciconcursos.com.br/noticias/prefeitura-de-vespasiano-mg-abre-selecao-para-cadastro-reserva-na-educacao-com-salarios-de-ate-3162
-- **PCI Sudeste** · Secretaria Municipal de Educação de Sete Lagoas · https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-sete-lagoas-mg-abre-selecao-para-profissionais-de-todos-os-niveis-de-escolaridade
-- **PCI Sudeste** · Prefeitura de Itarana · https://www.pciconcursos.com.br/noticias/prefeitura-de-itarana-es-abre-processo-seletivo-para-cargos-de-nivel-fundamental
-- **PCI Sudeste** · Semed - Secretaria Municipal de Educação · https://www.pciconcursos.com.br/noticias/prefeitura-de-vila-velha-es-abre-processo-seletivo-para-profissionais-da-educacao-com-nivel-superior
-- **PCI Sul** · Prefeitura de Campo Mourão · https://www.pciconcursos.com.br/noticias/prefeitura-de-campo-mourao-pr-abre-selecao-com-salarios-de-ate-10374
-- **PCI Sul** · Prefeitura de Palmeira · https://www.pciconcursos.com.br/noticias/prefeitura-de-palmeira-pr-anuncia-selecao-com-salarios-de-ate-5159-para-assistencia-social
-- **PCI Sul** · Prefeitura de Araricá · https://www.pciconcursos.com.br/noticias/prefeitura-de-ararica-rs-abre-selecao-para-auxiliar-geral-de-obras-com-salario-de-2509
-- **PCI Sul** · Prefeitura de Encruzilhada do Sul · https://www.pciconcursos.com.br/noticias/prefeitura-de-encruzilhada-do-sul-rs-abre-processo-seletivo-para-diversos-cargos-em-cadastro-reserva
-- **PCI Sul** · Prefeitura de Porto Alegre · https://www.pciconcursos.com.br/noticias/prefeitura-de-porto-alegre-rs-abre-selecao-para-cadastro-reserva-na-area-da-educacao
-- **PCI Sul** · Prefeitura de Tiradentes do Sul · https://www.pciconcursos.com.br/noticias/prefeitura-de-tiradentes-do-sul-rs-abre-selecao-para-agente-de-apoio-pedagogico
-- **PCI Sul** · Prefeitura de Ubiretama · https://www.pciconcursos.com.br/noticias/prefeitura-de-ubiretama-rs-abre-selecao-para-tecnico-em-enfermagem
-- **PCI Sul** · Prefeitura de Alfredo Wagner · https://www.pciconcursos.com.br/noticias/prefeitura-de-alfredo-wagner-sc-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas
-- **PCI Sul** · Prefeitura de Galvão · https://www.pciconcursos.com.br/noticias/prefeitura-de-galvao-sc-abre-processo-seletivo-com-11-vagas-e-cadastro-reserva
-- **PCI Sul** · Prefeitura de Monte Carlo · https://www.pciconcursos.com.br/noticias/prefeitura-de-monte-carlo-sc-abre-16-vagas-e-cadastro-reserva-em-novo-processo-seletivo
-- **PCI Sul** · Prefeitura de Planalto Alegre · https://www.pciconcursos.com.br/noticias/prefeitura-de-planalto-alegre-sc-abre-25-vagas-com-salarios-de-ate-11600
-- **PCI Sul** · Prefeitura de Santa Terezinha · https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-terezinha-sc-abre-concurso-e-processo-seletivo-com-57-vagas
-- **PCI Sul** · Prefeitura de Turvo · https://www.pciconcursos.com.br/noticias/prefeitura-de-turvo-sc-abre-processo-seletivo-com-salarios-de-ate-3809
-- **PCI Sul** · Prefeitura de União do Oeste · https://www.pciconcursos.com.br/noticias/prefeitura-de-uniao-do-oeste-sc-abre-concurso-com-10-vagas-e-cadastro-reserva
-- **PCI Nordeste** · Prefeitura de Penedo · https://www.pciconcursos.com.br/noticias/prefeitura-de-penedo-al-abre-selecao-para-profissionais-da-educacao-e-formacao-de-cadastro-reserva
-- **PCI Nordeste** · Prefeitura de Curaçá · https://www.pciconcursos.com.br/noticias/prefeitura-de-curaca-ba-abre-processo-seletivo-na-educacao-com-217-vagas
-- **PCI Nordeste** · Prefeitura de Mucambo · https://www.pciconcursos.com.br/noticias/prefeitura-de-mucambo-ce-abre-concurso-publico-com-48-vagas-para-a-educacao
-- **PCI Nordeste** · Prefeitura de Mucambo · https://www.pciconcursos.com.br/noticias/prefeitura-de-mucambo-ce-abre-concurso-publico-com-15-vagas-para-guarda-municipal
-- **PCI Nordeste** · Prefeitura de São José dos Ramos · https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-ramos-pb-abre-processo-seletivo-para-agentes-de-saude-e-endemias
-- **PCI Nordeste** · CRC - Conselho Regional de Contabilidade de Pernambuco · https://www.pciconcursos.com.br/noticias/crc-pe-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior-em-recife
-- **PCI Nordeste** · Prefeitura de Jurema · https://www.pciconcursos.com.br/noticias/prefeitura-de-jurema-pe-abre-concurso-publico-com-113-vagas-em-diversos-cargos
-- **PCI Nordeste** · Secretaria de Educação e Esportes de Bonito · https://www.pciconcursos.com.br/noticias/secretaria-de-educacao-e-esportes-de-bonito-pe-abre-221-vagas-em-diversas-funcoes
-- **PCI Nordeste** · Prefeitura de Angical do Piauí · https://www.pciconcursos.com.br/noticias/prefeitura-de-angical-do-piaui-pi-abre-31-vagas-e-cadastro-reserva-em-concurso-e-selecao
-- **PCI Nordeste** · Prefeitura de Elesbão Veloso · https://www.pciconcursos.com.br/noticias/prefeitura-de-elesbao-veloso-pi-abre-concurso-publico-com-91-vagas-e-cadastro-reserva
-- **PCI Nordeste** · Prefeitura de Várzea Branca · https://www.pciconcursos.com.br/noticias/prefeitura-de-varzea-branca-pi-abre-selecao-com-37-vagas-e-salarios-de-ate-2600
-- **PCI Norte** · Prefeitura de Cerejeiras · https://www.pciconcursos.com.br/noticias/prefeitura-de-cerejeiras-ro-abre-selecao-para-psicologos-com-salario-de-4057
-- **PCI Centro-Oeste** · Prefeitura de Minaçu · https://www.pciconcursos.com.br/noticias/prefeitura-de-minacu-go-abre-processo-seletivo-com-200-vagas-para-a-educacao
-- **PCI Centro-Oeste** · Prefeitura de Rio Verde · https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-verde-go-abre-336-vagas-para-profissionais-da-educacao
-- **PCI Centro-Oeste** · PREVIM - Instituto de Previdência dos Servidores do Município de Paranaíba · https://www.pciconcursos.com.br/noticias/previm-de-paranaiba-ms-abre-processo-seletivo-para-nivel-superior-em-direito
-- **PCI Centro-Oeste** · Secretaria Municipal de Educação de Paranaíba · https://www.pciconcursos.com.br/noticias/prefeitura-de-paranaiba-ms-abre-selecao-para-profissionais-da-educacao-com-salarios-de-ate-4813
-- **PCI Centro-Oeste** · Prefeitura de Poxoréu · https://www.pciconcursos.com.br/noticias/prefeitura-de-poxoreu-mt-abre-selecao-para-diversos-cargos-de-niveis-fundamental-e-tecnico
-- **PCI Centro-Oeste** · Secretaria Municipal de Saúde de Confresa · https://www.pciconcursos.com.br/noticias/prefeitura-de-confresa-mt-abre-processo-seletivo-com-206-vagas-na-area-da-saude
-- **PCI Centro-Oeste** · SEMED - Secretaria Municipal de Educação de Rosário Oeste · https://www.pciconcursos.com.br/noticias/semed-de-rosario-oeste-mt-abre-processo-seletivo-para-profissionais-de-nivel-medio-e-tecnico
+- **PCI Sudeste** · Prefeitura da Estância Turística de Apiaí · https://www.pciconcursos.com.br/noticias/prefeitura-de-apiai-sp-abre-processo-seletivo-com-105-vagas-para-niveis-medio
+- **PCI Sudeste** · Prefeitura de Divinolândia · https://www.pciconcursos.com.br/noticias/prefeitura-de-divinolandia-sp-abre-concurso-publico-com-46-vagas-e-salarios-de-ate-4603
+- **PCI Sudeste** · Prefeitura de Divinolândia · https://www.pciconcursos.com.br/noticias/prefeitura-de-divinolandia-sp-lanca-selecao-para-formacao-de-cadastro-reserva-com-ganhos-de-ate-7261
+- **PCI Sudeste** · Prefeitura de Ilha Comprida · https://www.pciconcursos.com.br/noticias/prefeitura-de-ilha-comprida-sp-abre-processo-seletivo-com-45-vagas-e-cadastro-reserva
+- **PCI Sudeste** · Prefeitura de Itapira · https://www.pciconcursos.com.br/noticias/prefeitura-de-itapira-sp-abre-concurso-para-cadastro-reserva-com-salarios-de-ate-10423
+- **PCI Sudeste** · Prefeitura de Pereiras · https://www.pciconcursos.com.br/noticias/prefeitura-de-pereiras-sp-abre-processo-seletivo-para-profissionais-de-nivel-superior-com-salarios-de-ate-4046
+- **PCI Sudeste** · Secretaria Municipal de Educação de Cabo Frio · https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-cabo-frio-rj-abre-processo-seletivo-para-profissional-de-apoio-escolar
+- **PCI Sudeste** · SEMED - Secretaria Municipal de Educação de São João da Barra · https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-da-barra-rj-abre-selecao-para-cadastro-reserva-na-educacao-com-salarios-ate-4333
+- **PCI Sudeste** · Prefeitura de Alpinópolis · https://www.pciconcursos.com.br/noticias/prefeitura-de-alpinopolis-mg-abre-processo-seletivo-para-farmaceutico-com-salario-de-4924
+- **PCI Sudeste** · Prefeitura de Juruaia · https://www.pciconcursos.com.br/noticias/prefeitura-de-juruaia-mg-abre-processo-seletivo-com-vagas-para-educacao-especial
+- **PCI Sudeste** · Prefeitura de Monte Sião · https://www.pciconcursos.com.br/noticias/prefeitura-de-monte-siao-mg-abre-processo-seletivo-para-formacao-de-cadastro-reserva-na-saude
+- **PCI Sudeste** · Prefeitura de Piranguçu · https://www.pciconcursos.com.br/noticias/prefeitura-de-pirangucu-mg-abre-processo-seletivo-para-cadastro-de-reserva-em-diversas-areas
+- **PCI Sudeste** · SAAE - Serviço Autônomo de Água e Esgoto de Guanhães · https://www.pciconcursos.com.br/noticias/saae-de-guanhaes-mg-abre-processo-seletivo-para-o-cargo-de-fiscal-com-salario-de-2229
+- **PCI Sudeste** · Secretaria Municipal de Educação de Piraúba · https://www.pciconcursos.com.br/noticias/prefeitura-de-pirauba-mg-abre-selecao-para-diretor-e-vice-diretor-escolar
+- **PCI Sudeste** · Prefeitura de Fundão · https://www.pciconcursos.com.br/noticias/prefeitura-de-fundao-es-abre-selecao-para-instrutores-de-nivel-medio-e-superior
+- **PCI Sudeste** · Prefeitura de João Neiva · https://www.pciconcursos.com.br/noticias/prefeitura-de-joao-neiva-es-abre-processo-seletivo-para-o-setor-educacional
+- **PCI Sudeste** · Prefeitura de Marataízes · https://www.pciconcursos.com.br/noticias/prefeitura-de-marataizes-es-abre-selecao-com-57-vagas-e-salarios-de-ate-4-2-mil
+- **PCI Sudeste** · Prefeitura de Piúma · https://www.pciconcursos.com.br/noticias/prefeitura-de-piuma-es-abre-selecao-com-24-vagas-para-guarda-vidas-e-coordenador
+- **PCI Sudeste** · Semed - Secretaria Municipal de Educação de Fundão · https://www.pciconcursos.com.br/noticias/semed-de-fundao-es-abre-processo-seletivo-para-profissionais-da-educacao
+- **PCI Sul** · Prefeitura de Nova Esperança · https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-esperanca-pr-abre-selecao-para-tecnicos-e-enfermeiros
+- **PCI Sul** · FURG - Universidade Federal do Rio Grande · https://www.pciconcursos.com.br/noticias/furg-rs-abre-concurso-com-5-vagas-para-cargos-tecnico-administrativos-em-educacao
+- **PCI Sul** · FURG - Universidade Federal do Rio Grande · https://www.pciconcursos.com.br/noticias/furg-rs-abre-concurso-publico-para-cargos-de-niveis-tecnico-e-superior-em-rio-grande
+- **PCI Sul** · Prefeitura de Charrua · https://www.pciconcursos.com.br/noticias/prefeitura-de-charrua-rs-abre-processo-seletivo-para-area-da-educacao
+- **PCI Sul** · Prefeitura de Santana da Boa Vista · https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-da-boa-vista-rs-prorroga-prazo-para-medico-pediatra-e-fonoaudiologo
+- **PCI Sul** · Prefeitura de Vera Cruz e Câmara de Vereadores · https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-vera-cruz-rs-abrem-concurso-com-30-vagas-e-salarios-de-ate-8487
+- **PCI Sul** · Prefeitura de Vista Alegre do Prata · https://www.pciconcursos.com.br/noticias/prefeitura-de-vista-alegre-do-prata-rs-abre-selecao-para-monitor-escolar-de-inclusao
+- **PCI Sul** · Prefeitura de Vitória das Missões · https://www.pciconcursos.com.br/noticias/prefeitura-de-vitoria-das-missoes-rs-abre-concurso-com-24-vagas-e-salarios-de-ate-7214
+- **PCI Sul** · FEBE - Fundação Educacional de Brusque · https://www.pciconcursos.com.br/noticias/febe-sc-abre-processo-seletivo-para-cargo-de-nivel-superior
+- **PCI Sul** · Prefeitura de Bocaina do Sul · https://www.pciconcursos.com.br/noticias/prefeitura-de-bocaina-do-sul-sc-abre-processo-seletivo-com-salarios-de-ate-16330
+- **PCI Sul** · Prefeitura de Bocaina do Sul · https://www.pciconcursos.com.br/noticias/prefeitura-de-bocaina-do-sul-sc-abre-processo-seletivo-para-diversos-cargos-nas-areas-de-educacao-saude-e-operacional
+- **PCI Sul** · Prefeitura de Brusque · https://www.pciconcursos.com.br/noticias/prefeitura-de-brusque-sc-abre-vagas-emergenciais-na-fundacao-zoobotanica
+- **PCI Sul** · Prefeitura de Nova Trento · https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-trento-sc-anuncia-vaga-para-auxiliar-de-servicos-gerais-com-salario-de-1688
+- **PCI Sul** · Prefeitura de Saudades · https://www.pciconcursos.com.br/noticias/prefeitura-de-saudades-sc-abre-concurso-com-salarios-iniciais-de-ate-7414
+- **PCI Nordeste** · Secretaria Municipal de Educação de Pitimbu · https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-pitimbu-pb-abre-selecao-com-146-vagas-e-salarios-de-ate-2500
+- **PCI Nordeste** · Prefeitura de Angical do Piauí · https://www.pciconcursos.com.br/noticias/prefeitura-de-angical-do-piaui-pi-abre-selecao-para-diversos-cargos-na-educacao-e-saude
+- **PCI Norte** · SEMED - Secretaria Municipal de Educação de Itamarati · https://www.pciconcursos.com.br/noticias/prefeitura-de-itamarati-am-abre-selecao-com-60-vagas-e-salarios-de-ate-2565-para-educacao-indigena
+- **PCI Norte** · Prefeitura de Amajarí · https://www.pciconcursos.com.br/noticias/prefeitura-de-amajari-rr-abre-processos-seletivos-com-8-vagas-para-atendimento-aos-povos-yanomami
+- **PCI Centro-Oeste** · Prefeitura de Costa Rica · https://www.pciconcursos.com.br/noticias/prefeitura-de-costa-rica-ms-abre-processo-seletivo-para-cadastro-reserva-na-educacao
+- **PCI Centro-Oeste** · Prefeitura de Tacuru · https://www.pciconcursos.com.br/noticias/prefeitura-de-tacuru-ms-abre-concurso-publico-com-154-vagas-e-cadastro-reserva
+- **PCI Centro-Oeste** · Prefeitura de Guarantã do Norte · https://www.pciconcursos.com.br/noticias/prefeitura-de-guaranta-do-norte-mt-abre-selecao-com-204-vagas-na-educacao
 
-
-Fontes que não responderam hoje: DOU: HTTP Error 502: Bad Gateway
 
 Próximo passo: ler o edital e avaliar se a ICEAD tem condições de preparar o material (rotina semanal).

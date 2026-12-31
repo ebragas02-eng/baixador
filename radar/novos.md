@@ -1,104 +1,116 @@
-Concursos novos encontrados pelo radar da ICEAD em 30/12/2026:
+Concursos novos encontrados pelo radar da ICEAD em 31/12/2026:
 
 ## Prioridade: bancos públicos, INSS e professor em estado, Distrito Federal, capital ou município grande
 
-- **PCI Sudeste** · SEDUC - Secretaria Municipal da Educação de Taiobeiras · https://www.pciconcursos.com.br/noticias/prefeitura-de-taiobeiras-mg-reabre-selecao-para-auxiliar-de-secretaria-escolar
-- **PCI Sudeste** · UFJF - Universidade Federal de Juiz de Fora · https://www.pciconcursos.com.br/noticias/ufjf-mg-abre-concurso-publico-com-47-vagas-para-professor-do-magisterio-superior
+- **Diário municipal** · Cachoeira do Sul/RS · 2026-12-29 · 7/ Lutero, o Coral Chorus Domini, o Coral Jubilate, o Coral Vozes do Viveiro/Associação Atlética Banco do Brasil (AABB), o Coral Centro de Professores do Estado · https://data.queridodiario.ok.org.br/4303004/2026-12-29/8192d24204e417775667ba4bfc0c46d93367602f.pdf
+- **DOU** · 31/12/2026 · <span class='highlight' style='background:#FFA;'>EDITAL</span> AGU Nº 1 - PROCURADOR DO BANCO CENTRAL DO BRASIL, DE 29 DE dezembro DE 2026 · Presidência da República/Advocacia-Geral da União · https://www.in.gov.br/web/dou/-/edital-agu-n-1-procurador-do-banco-central-do-brasil-de-29-de-dezembro-de-2026-753678058
+- **PCI Sudeste** · Unimontes - Universidade Estadual de Montes Claros · https://www.pciconcursos.com.br/noticias/unimontes-mg-reabre-concurso-publico-com-17-vagas-para-professores-de-educacao-fisica
+- **PCI Sudeste** · Unimontes - Universidade Estadual de Montes Claros · https://www.pciconcursos.com.br/noticias/unimontes-mg-reabre-concurso-publico-com-30-vagas-para-professores-de-enfermagem
+- **PCI Nordeste** · Prefeitura de Fortaleza dos Nogueiras · https://www.pciconcursos.com.br/noticias/prefeitura-de-fortaleza-dos-nogueiras-ma-abre-selecao-para-cadastro-reserva-de-professores
+- **PCI Norte** · UERR - Universidade Estadual de Roraima · https://www.pciconcursos.com.br/noticias/uerr-rr-reabre-selecao-para-professores-temporarios-em-diversas-areas-e-cidades
+- **PCI Centro-Oeste** · SEDUC - Secretaria de Estado de Educação de Mato Grosso · https://www.pciconcursos.com.br/noticias/seduc-mt-abre-processo-seletivo-com-196-vagas-e-salarios-de-8269
+- **Diário municipal** · Feira de Santana/BA · 2026-12-30 ·  ANO XII – EDIÇÃO 3700 – DATA 30/12/2026 SUMÁRIO PODER EXECUTIVO • Decretos Normativos • Decretos Individuais • Edital • Lei • Licitações • Portarias • Secretar · https://data.queridodiario.ok.org.br/2910800/2026-12-30/f762bc4dc2c6ac4875fe54a76ded905eb032fe04.pdf
+- **Diário municipal** · Curitiba/PR · 2026-12-30 · comissão, por servidores cedidos dos entes consorciados, ambos preferencialmente guardas municipais e por empregados públicos, admissíveis por concurso público  · https://data.queridodiario.ok.org.br/4106902/2026-12-30/3e3d06b2be1aaef37a15b6fd274a9fefafc7da4b.pdf
+- **Diário municipal** · Niterói/RJ · 2026-12-30 · controle de acesso as dependências, operação de elevadores e de copa, conforme as especificações constantes e no Termo de Referência – Anexo I do Edital e do in · https://data.queridodiario.ok.org.br/3303302/2026-12-30/3b75631e8537fbe33b3f0dbc956f1f801a827d75.pdf
+- **Diário municipal** · Campinas/SP · 2026-12-30 · gov.br/diario-oficial/suplementos.php Edições anteriores a 22 de fevereiro de 2002 deverão ser pesquisadas junto à Biblioteca Pública Municipal “Professor Ernes · https://data.queridodiario.ok.org.br/3509502/2026-12-30/69e33a0c84bb9f9c77c72bfd1d4f2f1474cf6c08.pdf
+- **Diário municipal** · Campinas/SP · 2026-12-29 · formulada por interessado, em relação à licitação em epígrafe, está disponível no sítio eletrônico oficial https:// campinas.sp.gov.br/licitacoes/edital/12908 e · https://data.queridodiario.ok.org.br/3509502/2026-12-29/0fab0d22381bb56ca778a91b47d67507203ff40e.pdf
+- **Diário municipal** · Osasco/SP · 2026-12-29 · (inclusive rendimentos) 12.122 - Despesas da Administração Geral da Educação Básica 12.361 - Despesas do Ensino Fundamental Despesas c/ Prof. Magistério em Efet · https://data.queridodiario.ok.org.br/3534401/2026-12-29/d28a354706a29e13e4159a5c2fe60501599dc7e6.pdf
+- **Diário municipal** · Santos/SP · 2026-12-29 · pedido por falta amparo legal alvará da empresa com pendência da licença da vigilância sanitária. ATOS DA COORDENADORIA DE LICITAÇÕES AVISO DE EDITAL DE PREGÃO  · https://data.queridodiario.ok.org.br/3548500/2026-12-29/60a4f986622afdb3771b12c32a558ff918ef2fed.pdf
+- **Diário municipal** · Londrina/PR · 2026-12-29 · - DIRETORIA DE ORCAMENTO - SMPOT 001 - DIRETORIA DE ORÇAMENTO f) EDITAL DE ABERTURA: 024/2024 - DDH/SMRH g) MOTIVO: Procede-se a seguinte nomeação por meio de c · https://data.queridodiario.ok.org.br/4113700/2026-12-29/14ca1a3d2011613d8f365cb8bfe4118aeaa22e3a.pdf
+- **Diário municipal** · Contagem/MG · 2026-12-29 · MARQUES 1213306 PROFESSOR DE EDUCAÇÃO BÁSICA PEB1-II 2 20619/2022-01A KARLA CRISTINA PIRES HASTENREITER 1280771 PROFESSOR DE EDUCAÇÃO BÁSICA PEB1-II 2 20621/202 · https://data.queridodiario.ok.org.br/3118601/2026-12-29/65c857ff333e4f776b1d38c0ed8a51484bc60719.pdf
 
 ## Professor (demais municípios)
 
-- **PCI Sudeste** · Prefeitura de Águas de Lindóia · https://www.pciconcursos.com.br/noticias/prefeitura-de-aguas-de-lindoia-sp-abre-selecao-para-cadastro-reserva-de-professores-com-salarios-de-ate-3999
-- **PCI Sudeste** · Prefeitura de Bariri · https://www.pciconcursos.com.br/noticias/prefeitura-de-bariri-sp-abre-processo-seletivo-para-professor-de-educacao-especial
-- **PCI Sudeste** · Prefeitura de Panorama · https://www.pciconcursos.com.br/noticias/prefeitura-de-panorama-sp-abre-selecao-para-secretario-escolar-e-professor-de-educacao-especial
-- **PCI Sudeste** · IFNMG - Instituto Federal do Norte de Minas Gerais · https://www.pciconcursos.com.br/noticias/ifnmg-mg-abre-vaga-para-professor-substituto-em-aracuai-na-area-de-administracao
-- **PCI Sudeste** · IFTM - Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro · https://www.pciconcursos.com.br/noticias/iftm-mg-abre-processo-seletivo-para-professores-com-salarios-de-ate-8340
-- **PCI Sul** · Prefeitura de Diamante D'Oeste · https://www.pciconcursos.com.br/noticias/prefeitura-de-diamante-doeste-pr-abre-processo-seletivo-para-professores-substitutos
-- **PCI Sul** · Prefeitura de Doutor Ricardo · https://www.pciconcursos.com.br/noticias/prefeitura-de-doutor-ricardo-rs-abre-selecao-para-professores-com-salarios-de-4161
-- **PCI Sul** · Prefeitura de Marques de Souza · https://www.pciconcursos.com.br/noticias/prefeitura-de-marques-de-souza-rs-abre-selecao-para-professores-e-monitor-educacional
-- **PCI Sul** · Prefeitura de Santo Antônio da Patrulha · https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-antonio-da-patrulha-rs-abre-selecoes-para-saude-bucal-e-magisterio
-- **PCI Sul** · Unipampa - Universidade Federal do Pampa · https://www.pciconcursos.com.br/noticias/unipampa-rs-abre-selecao-simplificada-para-professor-de-libras-com-bolsa-de-1850
-- **PCI Nordeste** · Prefeitura de Guanambi · https://www.pciconcursos.com.br/noticias/prefeitura-de-guanambi-ba-abre-selecao-com-196-vagas-para-professores-de-nivel-superior
-- **PCI Nordeste** · IFCE - Instituto Federal de Educação, Ciência e Tecnologia do Ceará · https://www.pciconcursos.com.br/noticias/ifce-ce-abre-processo-seletivo-para-professor-substituto-em-sobral
-- **PCI Nordeste** · Prefeitura de Itaporanga · https://www.pciconcursos.com.br/noticias/prefeitura-de-itaporanga-pb-abre-selecao-com-47-vagas-para-professores
-- **PCI Nordeste** · Prefeitura de Itapororoca · https://www.pciconcursos.com.br/noticias/prefeitura-de-itapororoca-pb-abre-processo-seletivo-para-professores-com-salario-de-4046
-- **PCI Nordeste** · Prefeitura de Carnaíba · https://www.pciconcursos.com.br/noticias/prefeitura-de-carnaiba-pe-abre-selecao-com-90-vagas-para-professores
-- **PCI Nordeste** · IFPI - Instituto Federal de Educação, Ciência e Tecnologia do Piauí · https://www.pciconcursos.com.br/noticias/ifpi-pi-abre-processo-seletivo-para-professores-substitutos-com-salarios-de-ate-8340
-- **PCI Nordeste** · Prefeitura de Lagoinha do Piauí · https://www.pciconcursos.com.br/noticias/prefeitura-de-lagoinha-do-piaui-pi-abre-selecao-com-32-vagas-para-professores
-- **PCI Nordeste** · Prefeitura de Novo Santo Antônio · https://www.pciconcursos.com.br/noticias/prefeitura-de-novo-santo-antonio-pi-abre-selecao-para-professores-com-salarios-de-ate-5130
-- **PCI Nordeste** · SMEB - Secretaria Municipal de Educação Básica de Ceará-Mirim · https://www.pciconcursos.com.br/noticias/smeb-de-ceara-mirim-rn-abre-selecao-com-282-vagas-e-salarios-de-ate-3206
-- **PCI Norte** · SEMED - Secretaria Municipal de Educação de Altamira · https://www.pciconcursos.com.br/noticias/semed-de-altamira-pa-abre-selecao-para-cadastro-de-reserva-de-professores
-- **PCI Norte** · Prefeitura de Rio Crespo · https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-crespo-ro-abre-processo-seletivo-com-4-vagas-para-professor-substituto
-- **PCI Norte** · UNIR - Fundação Universidade Federal de Rondônia · https://www.pciconcursos.com.br/noticias/unir-ro-selecao-para-professor-visitante-oferece-remuneracao-de-ate-26326
-- **PCI Norte** · IFTO - Instituto Federal de Educação, Ciência e Tecnologia do Tocantins · https://www.pciconcursos.com.br/noticias/ifto-to-abre-processo-seletivo-para-professores-substitutos-no-campus-palmas
-- **PCI Norte** · IFTO - Instituto Federal de Educação, Ciência e Tecnologia do Tocantins · https://www.pciconcursos.com.br/noticias/ifto-to-anuncia-processo-seletivo-para-professores-substitutos-com-remuneracao-de-ate-8992
-- **PCI Centro-Oeste** · IFMS - Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso do Sul · https://www.pciconcursos.com.br/noticias/ifms-ms-abre-selecao-para-professor-de-sociologia-em-nova-andradina
-- **PCI Centro-Oeste** · Prefeitura de Curvelândia · https://www.pciconcursos.com.br/noticias/prefeitura-de-curvelandia-mt-abre-processo-seletivo-com-6-vagas-para-professor
-- **PCI Centro-Oeste** · UFMT - Universidade Federal de Mato Grosso · https://www.pciconcursos.com.br/noticias/ufmt-mt-abre-processo-seletivo-para-professor-substituto-de-engenharia-civil
+- **PCI Sudeste** · Prefeitura da Estância Turística de Brotas · https://www.pciconcursos.com.br/noticias/prefeitura-de-brotas-sp-abre-processo-seletivo-para-professores-com-50-vagas-e-cadastro-reserva
+- **PCI Sudeste** · Prefeitura de Cajuru · https://www.pciconcursos.com.br/noticias/prefeitura-de-cajuru-sp-abre-selecao-para-cadastro-reserva-de-professores-com-nivel-superior
+- **PCI Sudeste** · UFF - Universidade Federal Fluminense · https://www.pciconcursos.com.br/noticias/uff-rj-abre-processo-seletivo-para-professor-substituto-em-gestao-de-biblioteca
+- **PCI Sudeste** · IFNMG - Instituto Federal do Norte de Minas Gerais · https://www.pciconcursos.com.br/noticias/ifnmg-mg-vaga-para-professor-substituto-com-salario-de-ate-8340-em-teofilo-otoni
+- **PCI Sudeste** · Prefeitura de Guarani · https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-processo-seletivo-para-professor-de-educacao-fisica-ii
+- **PCI Sul** · Prefeitura de Dois Irmãos · https://www.pciconcursos.com.br/noticias/prefeitura-de-dois-irmaos-rs-abre-selecao-para-cadastro-reserva-de-professores-com-nivel-superior
+- **PCI Sul** · Prefeitura de São Pedro do Butiá · https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-pedro-do-butia-rs-abre-vagas-para-professores-com-salarios-de-ate-3798
+- **PCI Sul** · IFC - Instituto Federal Catarinense · https://www.pciconcursos.com.br/noticias/ifc-sc-abre-vaga-para-professor-substituto-em-concordia
+- **PCI Sul** · Prefeitura de Ponte Alta · https://www.pciconcursos.com.br/noticias/prefeitura-de-ponte-alta-sc-prorroga-inscricoes-de-processo-seletivo-para-professores
+- **PCI Nordeste** · Prefeitura de Cariús · https://www.pciconcursos.com.br/noticias/prefeitura-de-carius-ce-abre-selecao-para-professores-e-profissionais-de-nivel-medio-e-superior
+- **PCI Nordeste** · UFPI - Universidade Federal do Piauí · https://www.pciconcursos.com.br/noticias/ufpi-pi-abre-processo-seletivo-para-professor-substituto-de-patologia-bucal
+- **PCI Norte** · IFRO - Instituto Federal de Educação, Ciência e Tecnologia de Rondônia · https://www.pciconcursos.com.br/noticias/ifro-ro-abre-vagas-para-professores-substitutos-no-campus-jaru
+- **PCI Norte** · UFT - Universidade Federal do Tocantins · https://www.pciconcursos.com.br/noticias/uft-to-abre-processo-seletivo-com-10-vagas-para-professor-visitante-e-salarios-acima-de-26-mil
+- **PCI Centro-Oeste** · Prefeitura de Curvelândia · https://www.pciconcursos.com.br/noticias/prefeitura-de-curvelandia-mt-retifica-processo-seletivo-com-6-vagas-para-professor
+- **PCI Centro-Oeste** · Prefeitura de São José do Xingu · https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-do-xingu-mt-abre-selecao-com-30-vagas-para-professores-e-salarios-de-4140
+- **PCI Centro-Oeste** · UFMT - Universidade Federal de Mato Grosso · https://www.pciconcursos.com.br/noticias/ufmt-mt-abre-selecao-para-professor-substituto-de-libras-com-salarios-de-ate-8058
+- **Diário municipal** · Ouro Verde do Oeste/PR · 2026-12-30 · Prefeito do Município de Ouro Verde do Oeste/PR ANEXO I – PLANO DE CONTRATAÇÕES ANUAL 2027 ABERTURA DA REQUISIÇÃO JANEIRO 2027 - PUBLICAÇÃO DO EDITAL JANEIRO 20 · https://data.queridodiario.ok.org.br/4117453/2026-12-30/a25b0897344d12110ab225702ef57d771d97d0e9.pdf
+- **Diário municipal** · Casimiro de Abreu/RJ · 2026-12-30 · MUNICIPAL. CONSIDERANDO os termos do Processo Administrativo nº 2.960/2023; CONSIDERANDO a necessidade de provimento dos cargos pre- vistos no Concurso Público  · https://data.queridodiario.ok.org.br/3301306/2026-12-30/ae9168bf95750f2fac7c3014311a662d309d6231.pdf
+- **Diário municipal** · Dois Irmãos/RS · 2026-12-30 · de 2026 secretaria MUNICÍPIO DE DOIS IRMÃOS Outros Outros 452/2026, de 29/12/2026 EDITAL Nº. 183/2026 EDITAL DE CHAMADA PARA TOMADA DE POSSE NOMEAMOS: Classific · https://data.queridodiario.ok.org.br/4306403/2026-12-30/92185da7b992a18a5be3e7260721d1840d4058ba.pdf
+- **Diário municipal** · Itabaianinha/SE · 2026-12-30 · n" 962. rle 09 de dezembro de 1016 e Lei Municipâl n" 1.082. de 17 de setcmbÍo de 2(l2l ( Jcmai\ lcgi\lâçào aplicá!el. PÀRECER JURtDtCO: ll8 202ô O Edital e dem · https://data.queridodiario.ok.org.br/2803005/2026-12-30/75fca760168714421f5c5616268b356e8e7ca576.pdf
+- **Diário municipal** · União Paulista/SP · 2026-12-30 ·  EDITAL DE HOMOLOGAÇÃO DOS INSCRITOS A PREFEITURA MUNICIPAL DE UNIÃO PAULISTA, na forma prevista no artigo 37, II, da Constituição Federal, torna pública a HOMO · https://data.queridodiario.ok.org.br/3555703/2026-12-30/055b2f7a0e662c74ac0fa3dea53848e71df3dfee.pdf
+- **Diário municipal** · Luiziânia/SP · 2026-12-29 · ....................................01 EDITAL DE ABERTURA DO CONCURSO PÚBLICO Nº 02/2026 DA PREFEITURA MUNICIPAL DE LUIZIÂNIA/SP................................ · https://data.queridodiario.ok.org.br/3527702/2026-12-29/1abbe0b4c32fb1a59c73b98dc756f5cfde0a25df.pdf
+- **Diário municipal** · Aramari/BA · 2026-12-29 · em andamento o processo administrativo que tem por objeto Contratação de empresa especializada para prestação de serviços técnicos de elaboração de edital, orga · https://data.queridodiario.ok.org.br/2902203/2026-12-29/05a3f6ff2b6f4f013ffaf8f87d0b954d7123ac5a.pdf
+- **Diário municipal** · Apucarana/PR · 2026-12-29 · 42 (quatrocentos e sessenta e cinco mil e trezentos e setenta e um reais e quarenta e dois centavos). Centro Cívico José de Oliveira Rosa Rua Professor Erasto G · https://data.queridodiario.ok.org.br/4101408/2026-12-29/f44206e0e890fa4f9b0ba5eb2eeacdd0fdf17ee6.pdf
+- **Diário municipal** · Casimiro de Abreu/RJ · 2026-12-29 · MUNICIPAL. CONSIDERANDO os termos do Processo Administrativo nº 2.960/2023; CONSIDERANDO a necessidade de provimento dos cargos pre- vistos no Concurso Público  · https://data.queridodiario.ok.org.br/3301306/2026-12-29/7ca8eb77ec1d7afe6592bbf58f74cb9f511b0358.pdf
+- **Diário municipal** · Itabaianinha/SE · 2026-12-29 · ITABAIANINHA/SE. A sessão da Concorrência Eletrônica 05/2026, que estava prevista para 15.01.2027, foi suspensa tendo em vista a necessidade de alteração no Edi · https://data.queridodiario.ok.org.br/2803005/2026-12-29/b373cdcec7e410e11916ab1e7f9589549422800a.pdf
+- **Diário municipal** · Rio Largo/AL · 2026-12-28 · 11050081/2026, RESOLVE: Art. 1º Designar os servidores abaixo relacionados para compor a Comissão Organizadora do Processo Seletivo Simplificado, regido pelo Ed · https://data.queridodiario.ok.org.br/2700000/2026-12-28/f699267c0a6e01b589f401d7cd4a8abe8f46f840.pdf
 
 ## Outras áreas
 
-- **PCI Sudeste** · Prefeitura da Estância Balneária de Ilhabela · https://www.pciconcursos.com.br/noticias/prefeitura-de-ilhabela-sp-abre-selecao-para-formadores-desportivos-com-salarios-de-2850
-- **PCI Sudeste** · Prefeitura de Luiziânia · https://www.pciconcursos.com.br/noticias/prefeitura-de-luiziania-sp-abre-concurso-e-processo-seletivo-com-12-vagas-e-salarios-de-ate-14798
-- **PCI Sudeste** · Prefeitura de Queiroz · https://www.pciconcursos.com.br/noticias/prefeitura-de-queiroz-sp-abre-concurso-publico-com-17-vagas-e-salarios-de-ate-15048
-- **PCI Sudeste** · Prefeitura de Santa Cruz do Rio Pardo · https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-cruz-do-rio-pardo-sp-abre-selecao-para-cadastro-reserva-na-educacao-e-assistencia-social
-- **PCI Sudeste** · Câmara de Ferros · https://www.pciconcursos.com.br/noticias/camara-de-ferros-mg-abre-concurso-publico-com-salarios-de-ate-4-3-mil
-- **PCI Sudeste** · Prefeitura de Carandaí · https://www.pciconcursos.com.br/noticias/prefeitura-de-carandai-mg-abre-selecao-para-cadastro-reserva-na-educacao-com-salarios-de-ate-5130
-- **PCI Sudeste** · Prefeitura de Laranjal · https://www.pciconcursos.com.br/noticias/prefeitura-de-laranjal-mg-abre-processo-seletivo-para-acompanhante-especializado-escolar
-- **PCI Sudeste** · Prefeitura de Luz · https://www.pciconcursos.com.br/noticias/prefeitura-de-luz-mg-abre-processo-seletivo-para-cadastro-de-reserva-em-diversas-areas
-- **PCI Sudeste** · Prefeitura de Paracatu · https://www.pciconcursos.com.br/noticias/prefeitura-de-paracatu-mg-abre-processo-seletivo-para-a-area-da-educacao
-- **PCI Sudeste** · Prefeitura de Volta Grande · https://www.pciconcursos.com.br/noticias/prefeitura-de-volta-grande-mg-abre-selecao-para-profissional-de-apoio-a-inclusao
-- **PCI Sudeste** · Secretaria Municipal de Educação de Nanuque · https://www.pciconcursos.com.br/noticias/prefeitura-de-nanuque-mg-abre-selecao-com-salarios-de-ate-7420-para-educacao
-- **PCI Sudeste** · Secretaria Municipal de Educação, Esportes e da Juventude de Esmeraldas · https://www.pciconcursos.com.br/noticias/prefeitura-de-esmeraldas-mg-abre-selecao-com-51-vagas-para-a-area-da-educacao
-- **PCI Sudeste** · Secretaria Municipal de Saúde de Muriaé · https://www.pciconcursos.com.br/noticias/prefeitura-de-muriae-mg-abre-processo-seletivo-para-medicos-com-salarios-de-ate-6234
-- **PCI Sudeste** · UFMG - Universidade Federal de Minas Gerais · https://www.pciconcursos.com.br/noticias/ufmg-mg-abre-concurso-publico-com-108-vagas-para-tecnicos-e-analistas
-- **PCI Sudeste** · Prefeitura de São Mateus · https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-mateus-es-abre-processo-seletivo-para-a-area-da-educacao
-- **PCI Sul** · Prefeitura de Cafelândia · https://www.pciconcursos.com.br/noticias/prefeitura-de-cafelandia-pr-abre-concurso-publico-com-166-vagas-e-salarios-de-ate-26-mil
-- **PCI Sul** · Prefeitura de Icaraíma · https://www.pciconcursos.com.br/noticias/prefeitura-de-icaraima-pr-abre-processo-seletivo-com-salarios-de-ate-4937
-- **PCI Sul** · Prefeitura de Bento Gonçalves · https://www.pciconcursos.com.br/noticias/prefeitura-de-bento-goncalves-rs-abre-vagas-com-salarios-de-ate-7-7-mil
-- **PCI Sul** · Prefeitura de Cacique Doble · https://www.pciconcursos.com.br/noticias/prefeitura-de-cacique-doble-rs-abre-processos-seletivos-para-17-vagas-na-area-da-educacao
-- **PCI Sul** · Prefeitura de Capão da Canoa · https://www.pciconcursos.com.br/noticias/prefeitura-de-capao-da-canoa-rs-abre-selecao-para-medicos-em-diversas-especialidades
-- **PCI Sul** · Prefeitura de Nova Araçá · https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-araca-rs-abre-processo-seletivo-com-6-vagas-e-cadastro-reserva
-- **PCI Sul** · Prefeitura de Pelotas · https://www.pciconcursos.com.br/noticias/municipio-de-pelotas-rs-abre-selecao-com-18-vagas-para-motorista-de-transporte-escolar
-- **PCI Sul** · Prefeitura de Santana da Boa Vista · https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-da-boa-vista-rs-abre-selecao-para-medico-psiquiatra
-- **PCI Sul** · Prefeitura de Santo Cristo · https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-cristo-rs-abre-selecao-para-formacao-de-cadastro-reserva-de-monitores
-- **PCI Sul** · Prefeitura de São Sepé · https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-sepe-rs-abre-processo-seletivo-para-engenheiros-e-agente-tecnico
-- **PCI Sul** · Prefeitura de Xangri-Lá · https://www.pciconcursos.com.br/noticias/prefeitura-de-xangri-la-rs-abre-selecao-para-tecnicos-em-enfermagem-com-6-vagas-imediatas
-- **PCI Sul** · Prefeitura de Atalanta · https://www.pciconcursos.com.br/noticias/prefeitura-de-atalanta-sc-abre-processo-seletivo-para-formacao-de-cadastro-reserva
-- **PCI Nordeste** · Prefeitura de Salvador · https://www.pciconcursos.com.br/noticias/prefeitura-de-salvador-ba-abre-selecao-com-78-vagas-para-educador-social-no-carnaval
-- **PCI Nordeste** · Secretaria Municipal de Educação de Canindé · https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-caninde-ce-anuncia-processo-seletivo-para-profissionais-de-diferentes-niveis-de-escolaridade
-- **PCI Nordeste** · Secretaria Municipal de Educação e Desporto de Guaiúba · https://www.pciconcursos.com.br/noticias/prefeitura-de-guaiuba-ce-abre-selecao-para-formacao-de-cadastro-de-reserva-e-contratacoes-imediatas
-- **PCI Nordeste** · SME - Secretaria Municipal de Educação · https://www.pciconcursos.com.br/noticias/secretaria-de-educacao-de-mauriti-ce-abre-selecao-para-cargos-de-nivel-medio
-- **PCI Nordeste** · SME - Secretaria Municipal de Educação de Ipaporanga · https://www.pciconcursos.com.br/noticias/prefeitura-de-ipaporanga-ce-abre-selecao-para-cargos-de-gestao-escolar-com-exigencia-de-licenciatura
-- **PCI Nordeste** · Câmara de Timbaúba · https://www.pciconcursos.com.br/noticias/camara-de-timbauba-pe-abre-concurso-publico-com-salarios-de-ate-3000
-- **PCI Nordeste** · Prefeitura do Paulista · https://www.pciconcursos.com.br/noticias/prefeitura-do-paulista-pe-prorroga-inscricoes-de-selecao-com-100-vagas-para-apoio-escolar
-- **PCI Norte** · Prefeitura de Tonantins · https://www.pciconcursos.com.br/noticias/prefeitura-de-tonantins-am-abre-processo-seletivo-com-453-vagas-na-educacao
-- **PCI Norte** · SEMED - Secretaria Municipal de Educação de Nova Timboteua · https://www.pciconcursos.com.br/noticias/semed-de-nova-timboteua-pa-abre-processo-seletivo-com-172-vagas-para-diversos-cargos
-- **PCI Norte** · SEMED - Secretaria Municipal de Educação de São Luiz do Anauá · https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-luiz-do-anaua-rr-abre-126-vagas-na-area-da-educacao
-- **PCI Centro-Oeste** · Prefeitura de Bonfinópolis · https://www.pciconcursos.com.br/noticias/prefeitura-de-bonfinopolis-go-abre-selecao-com-31-vagas-e-salarios-de-ate-5130
-- **PCI Centro-Oeste** · Prefeitura de Santa Bárbara de Goiás · https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-barbara-de-goias-go-abre-64-vagas-na-educacao-com-salarios-de-ate-4800
-- **PCI Centro-Oeste** · Prefeitura de Terenos · https://www.pciconcursos.com.br/noticias/prefeitura-de-terenos-ms-abre-selecao-para-cadastro-reserva-em-diversos-cargos
-- **DOU** · 30/12/2026 · PORTARIA Nº 753/DPM-BSB, DE 23 DE DEZEMBRO DE 2026 · Ministério da Defesa/Comando da Marinha/Diretoria-Geral do Pessoal da Marinha/Di · https://www.in.gov.br/web/dou/-/portaria-n-753/dpm-bsb-de-23-de-dezembro-de-2026-753408267
-- **DOU** · 30/12/2026 · PORTARIA DE PESSOAL RFB/SUTRI Nº 183, DE 28 DE DEZEMBRO DE 2026 · Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretari · https://www.in.gov.br/web/dou/-/portaria-de-pessoal-rfb/sutri-n-183-de-28-de-dezembro-de-2026-753408165
-- **DOU** · 30/12/2026 · Portaria de Pessoal MAPA nº 62, de 18 de dezembro de 2026 · Ministério da Agricultura e Pecuária/Secretaria Executiva/Subsecretaria de Gestã · https://www.in.gov.br/web/dou/-/portaria-de-pessoal-mapa-n-62-de-18-de-dezembro-de-2026-753408086
-- **DOU** · 30/12/2026 · PORTARIA MINC Nº 845, DE 24 DE DEZEMBRO DE 2026 · Ministério da Cultura/Gabinete do Ministro · https://www.in.gov.br/web/dou/-/portaria-minc-n-845-de-24-de-dezembro-de-2026-753408007
-- **DOU** · 30/12/2026 · PORTARIA IPHAN/MinC Nº 552, DE 29 DE DEZEMBRO DE 2026 · Ministério da Cultura/Instituto do Patrimônio Histórico e Artístico Nacional · https://www.in.gov.br/web/dou/-/portaria-iphan/minc-n-552-de-29-de-dezembro-de-2026-753407979
-- **DOU** · 30/12/2026 · PORTARIA DE PESSOAL Nº 617, DE 28 DE DEZEMBRO DE 2026 · Ministério do Desenvolvimento Agrário e Agricultura Familiar/Instituto Nacional  · https://www.in.gov.br/web/dou/-/portaria-de-pessoal-n-617-de-28-de-dezembro-de-2026-753407770
-- **DOU** · 30/12/2026 · PORTARIA GDG Nº 217, DE 29 DE DEZEMBRO DE 2026 · Ministério da Educação/Universidade Federal de Ciência e Inovação de Minas Gerai · https://www.in.gov.br/web/dou/-/portaria-gdg-n-217-de-29-de-dezembro-de-2026-753407691
-- **DOU** · 30/12/2026 · PORTARIA Nº 5.667/IFAL, DE 29 DE DEZEMBRO DE 2026 · Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Al · https://www.in.gov.br/web/dou/-/portaria-n-5.667/ifal-de-29-de-dezembro-de-2026-753407612
-- **DOU** · 30/12/2026 · PORTARIA Nº 3.341/IFBA, DE 29 DE DEZEMBRO DE 2026 · Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia da Ba · https://www.in.gov.br/web/dou/-/portaria-n-3.341/ifba-de-29-de-dezembro-de-2026-753407533
-- **DOU** · 30/12/2026 · PORTARIA REIT/IFRO N° 8.109, DE 28 DE DEZEMBRO DE 2026 · Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Ro · https://www.in.gov.br/web/dou/-/portaria-reit/ifro-n-8.109-de-28-de-dezembro-de-2026-753407454
-- **DOU** · 30/12/2026 · PORTARIA Nº 8.115/VLH/IFRO, DE 28 DE DEZEMBRO DE 2026 · Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Ro · https://www.in.gov.br/web/dou/-/portaria-n-8.115/vlh/ifro-de-28-de-dezembro-de-2026-753407375
-- **DOU** · 30/12/2026 · PORTARIA Nº 8.116/VLH/IFRO, DE 28 DE DEZEMBRO DE 2026 · Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Ro · https://www.in.gov.br/web/dou/-/portaria-n-8.116/vlh/ifro-de-28-de-dezembro-de-2026-753407296
-- **DOU** · 30/12/2026 · PORTARIA Nº 5.129/IFRR, DE 24 DE DEZEMBRO DE 2026 · Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Ro · https://www.in.gov.br/web/dou/-/portaria-n-5.129/ifrr-de-24-de-dezembro-de-2026-753407217
-- **DOU** · 30/12/2026 · Portaria GABREITOR/IFSUDMG nº 1.375, de 29 de Dezembro de 2026 · Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Su · https://www.in.gov.br/web/dou/-/portaria-gabreitor/ifsudmg-n-1.375-de-29-de-dezembro-de-2026-753407138
-- **DOU** · 30/12/2026 · Portaria GABREITOR/IFSUDMG nº 1.377, de 29 de Dezembro de 2026 · Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Su · https://www.in.gov.br/web/dou/-/portaria-gabreitor/ifsudmg-n-1.377-de-29-de-dezembro-de-2026-753407059
-- **DOU** · 30/12/2026 · PORTARIA N° 2.994, DE 28 DE DEZEMBRO DE 2026 · Ministério da Educação/Universidade Federal de Alfenas · https://www.in.gov.br/web/dou/-/portaria-n-2.994-de-28-de-dezembro-de-2026-753406980
-- **DOU** · 30/12/2026 · PORTARIA DE PESSOAL PROGEPE/UFJF Nº 1.761, DE 29 de dezembro de 2026 · Ministério da Educação/Universidade Federal de Juiz de Fora/Pró-Reitoria de Gest · https://www.in.gov.br/web/dou/-/portaria-de-pessoal-progepe/ufjf-n-1.761-de-29-de-dezembro-de-2026-753406901
-- **DOU** · 30/12/2026 · PORTARIAS DE 29 DE DEZEMBRO DE 2026 · Ministério da Educação/Universidade Federal do Rio Grande do Norte · https://www.in.gov.br/web/dou/-/portarias-de-29-de-dezembro-de-2026-753406822
-- **DOU** · 30/12/2026 · RETIFICAÇÃO · Ministério da Educação/Universidade Federal do Rio Grande do Norte · https://www.in.gov.br/web/dou/-/retificacao-753406743
-- **DOU** · 30/12/2026 · PORTARIA N° 13.992, DE 14 DE DEZEMBRO DE 2026 · Ministério da Educação/Universidade Federal do Rio de Janeiro/Pró-Reitoria de Pe · https://www.in.gov.br/web/dou/-/portaria-n-13.992-de-14-de-dezembro-de-2026-753406664
+- **PCI Sudeste** · Prefeitura de Santo Antônio do Aracanguá · https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-antonio-do-aracangua-sp-abre-processo-seletivo-para-cadastro-reserva
+- **PCI Sudeste** · Prefeitura do Município de Palmares Paulista · https://www.pciconcursos.com.br/noticias/prefeitura-de-palmares-paulista-sp-abre-concurso-publico-com-salarios-de-ate-6156
+- **PCI Sudeste** · Câmara de Guapé · https://www.pciconcursos.com.br/noticias/camara-de-guape-mg-abre-concurso-publico-com-salarios-de-ate-6000
+- **PCI Sudeste** · CISDESTE - Consórcio Intermunicipal de Saúde para o Gerenciamento da Rede de Urgência e Emergência da Macro Sudeste · https://www.pciconcursos.com.br/noticias/cisdeste-mg-abre-vagas-para-condutor-socorrista-e-tecnico-de-enfermagem-em-5-cidades
+- **PCI Sudeste** · Prefeitura de Além Paraíba · https://www.pciconcursos.com.br/noticias/prefeitura-de-alem-paraiba-mg-abre-356-vagas-em-processos-seletivos
+- **PCI Sudeste** · Prefeitura de Congonhas do Norte · https://www.pciconcursos.com.br/noticias/prefeitura-de-congonhas-do-norte-mg-abre-processo-seletivo-com-salarios-de-ate-3022
+- **PCI Sudeste** · Prefeitura de Guarani · https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-vaga-para-psicologo-com-salario-de-2785
+- **PCI Sudeste** · Prefeitura de Guarani · https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-vaga-para-nutricionista-com-salario-de-2671
+- **PCI Sudeste** · Prefeitura de Guarani · https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-processo-seletivo-para-fonoaudiologo-com-salario-de-2785
+- **PCI Sudeste** · Prefeitura de Guarani · https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-vagas-com-salarios-de-4581-na-educacao
+- **PCI Sudeste** · Prefeitura de Guarani · https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-processo-seletivo-com-29-vagas-para-a-area-da-educacao
+- **PCI Sudeste** · Prefeitura de Guarani · https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-12-vagas-para-monitor-de-creche
+- **PCI Sudeste** · Prefeitura de Guarani · https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-35-vagas-para-profissional-de-apoio-escolar
+- **PCI Sudeste** · Prefeitura de Guarani · https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-vagas-para-motoristas-do-transporte-escolar
+- **PCI Sudeste** · Prefeitura de Guarani · https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-14-vagas-para-nivel-fundamental-incompleto
+- **PCI Sudeste** · Prefeitura de Guarani · https://www.pciconcursos.com.br/noticias/prefeitura-de-guarani-mg-abre-processo-seletivo-para-o-cargo-de-cantineira
+- **PCI Sudeste** · Prefeitura de Ouro Branco · https://www.pciconcursos.com.br/noticias/prefeitura-de-ouro-branco-mg-prorroga-inscricoes-de-selecao-com-72-vagas
+- **PCI Sudeste** · Prefeitura de Rio do Prado · https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-do-prado-mg-abre-concurso-com-37-vagas-e-cadastro-reserva
+- **PCI Sudeste** · Prefeitura de São Tiago · https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-tiago-mg-abre-processo-seletivo-para-15-vagas-de-apoio-escolar
+- **PCI Sudeste** · Prefeitura de Teixeiras · https://www.pciconcursos.com.br/noticias/prefeitura-de-teixeiras-mg-abre-vagas-para-assistente-social-psicologo-e-psicopedagogo
+- **PCI Sudeste** · Secretaria Municipal de Educação de Jaíba · https://www.pciconcursos.com.br/noticias/prefeitura-de-jaiba-mg-abre-204-vagas-em-novo-processo-seletivo-para-a-educacao
+- **PCI Sudeste** · SME - Secretaria Municipal de Educação de Machacalis · https://www.pciconcursos.com.br/noticias/prefeitura-de-machacalis-mg-abre-selecao-para-cadastro-reserva-de-profissionais-da-educacao
+- **PCI Sul** · Prefeitura de Ajuricaba · https://www.pciconcursos.com.br/noticias/prefeitura-de-ajuricaba-rs-abre-selecao-para-agentes-comunitarios-de-saude
+- **PCI Sul** · Prefeitura de Estrela · https://www.pciconcursos.com.br/noticias/prefeitura-de-estrela-rs-abre-processo-seletivo-para-motoristas-na-area-da-saude
+- **PCI Sul** · Prefeitura de Porto Xavier · https://www.pciconcursos.com.br/noticias/prefeitura-de-porto-xavier-rs-abre-selecao-para-auxiliar-de-cuidados-infantis
+- **PCI Sul** · Prefeitura de Santa Vitória do Palmar · https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-vitoria-do-palmar-rs-abre-selecao-para-monitor-social
+- **PCI Sul** · Prefeitura de São Sepé · https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-sepe-rs-abre-selecao-para-assistente-social-e-administrador
+- **PCI Sul** · Prefeitura de Seberi · https://www.pciconcursos.com.br/noticias/prefeitura-de-seberi-rs-abre-processo-seletivo-para-nutricionista-farmaceutico-e-psicologo
+- **PCI Sul** · FCEP - Fundação de Cultura e Eventos de Piratuba · https://www.pciconcursos.com.br/noticias/fcep-sc-abre-selecao-emergencial-para-agente-de-servicos-gerais-internos
+- **PCI Sul** · Prefeitura de Bom Jardim da Serra · https://www.pciconcursos.com.br/noticias/prefeitura-de-bom-jardim-da-serra-sc-abre-processo-seletivo-com-10-vagas-e-cadastro-reserva
+- **PCI Sul** · Prefeitura de Irati · https://www.pciconcursos.com.br/noticias/prefeitura-de-irati-sc-prorroga-processo-seletivo-com-quatro-vagas-e-cadastro-reserva
+- **PCI Nordeste** · Prefeitura de Palmeira dos Índios · https://www.pciconcursos.com.br/noticias/prefeitura-de-palmeira-dos-indios-al-abre-540-vagas-para-a-educacao
+- **PCI Nordeste** · Prefeitura de Jiquiriçá · https://www.pciconcursos.com.br/noticias/prefeitura-de-jiquirica-ba-abre-selecao-para-27-vagas-e-cadastro-reserva
+- **PCI Nordeste** · Prefeitura de Jiquiriçá · https://www.pciconcursos.com.br/noticias/prefeitura-de-jiquirica-ba-abre-selecao-para-o-samu-com-10-vagas-imediatas
+- **PCI Nordeste** · Prefeitura de Cedro · https://www.pciconcursos.com.br/noticias/prefeitura-de-cedro-ce-abre-selecao-para-cargo-de-enfermeiro
+- **PCI Nordeste** · Prefeitura de Milagres · https://www.pciconcursos.com.br/noticias/prefeitura-de-milagres-ce-anuncia-selecao-para-cuidadores-com-remuneracao-de-1621
+- **PCI Nordeste** · Prefeitura de Mucambo · https://www.pciconcursos.com.br/noticias/prefeitura-de-mucambo-ce-reabre-inscricoes-de-concurso-com-48-vagas-para-a-educacao
+- **PCI Nordeste** · Prefeitura de Mucambo · https://www.pciconcursos.com.br/noticias/prefeitura-de-mucambo-ce-reabre-inscricoes-de-concurso-com-15-vagas-para-guarda-municipal
+- **PCI Nordeste** · Prefeitura de Pentecoste · https://www.pciconcursos.com.br/noticias/prefeitura-de-pentecoste-ce-abre-processo-seletivo-com-273-vagas-temporarias
+- **PCI Nordeste** · Câmara de Picuí · https://www.pciconcursos.com.br/noticias/camara-de-picui-pb-reabre-inscricoes-de-concurso-publico-com-sete-vagas
+- **PCI Nordeste** · Prefeitura de Gurjão · https://www.pciconcursos.com.br/noticias/prefeitura-de-gurjao-pb-retifica-concurso-publico-com-42-vagas-e-salarios-de-ate-6400
+- **PCI Nordeste** · Prefeitura de São Francisco · https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-francisco-pb-abre-processo-seletivo-para-cadastro-de-reserva-em-diversos-cargos
+- **PCI Nordeste** · Prefeitura de Marcolândia · https://www.pciconcursos.com.br/noticias/prefeitura-de-marcolandia-pi-abre-selecao-publica-com-84-vagas-e-reserva
+- **PCI Nordeste** · Secretaria Municipal de Educação de Dom Expedito Lopes · https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-dom-expedito-lopes-pi-reabre-selecao-com-34-vagas
+- **PCI Nordeste** · Câmara de Afonso Bezerra · https://www.pciconcursos.com.br/noticias/camara-de-afonso-bezerra-rn-republica-edital-de-concurso-publico-com-11-vagas
+- **PCI Nordeste** · Câmara de Maxaranguape · https://www.pciconcursos.com.br/noticias/camara-de-maxaranguape-rn-reabre-concurso-publico-com-vagas-para-niveis-medio-e-superior
+- **PCI Nordeste** · Câmara de Pendências · https://www.pciconcursos.com.br/noticias/camara-de-pendencias-rn-republica-edital-de-concurso-publico-com-11-vagas
+- **PCI Nordeste** · Prefeitura de Jardim do Seridó · https://www.pciconcursos.com.br/noticias/prefeitura-de-jardim-do-serido-rn-prorroga-processo-seletivo-com-25-vagas-e-cadastro-de-reserva
+- **PCI Norte** · Prefeitura de Japurá · https://www.pciconcursos.com.br/noticias/prefeitura-de-japura-am-abre-processo-seletivo-com-491-vagas-na-educacao
+- **PCI Norte** · Prefeitura de Santa Maria das Barreiras · https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-maria-das-barreiras-pa-abre-processo-seletivo-com-12-vagas-e-cadastro-reserva
+- **PCI Norte** · Prefeitura de Colorado do Oeste · https://www.pciconcursos.com.br/noticias/prefeitura-de-colorado-do-oeste-ro-prorroga-selecao-com-20-vagas
+- **PCI Centro-Oeste** · AGU - Advocacia-Geral da União · https://www.pciconcursos.com.br/noticias/agu-df-abre-concursos-com-170-vagas-para-advogados-e-procuradores
+- **PCI Centro-Oeste** · DPU - Defensoria Pública da União · https://www.pciconcursos.com.br/noticias/defensoria-publica-da-uniao-df-abre-concurso-com-subsidio-de-28955
+- **PCI Centro-Oeste** · Prefeitura de Taquarussu · https://www.pciconcursos.com.br/noticias/prefeitura-de-taquarussu-ms-abre-selecao-para-cadastro-de-reserva-em-diversos-cargos
+- **PCI Centro-Oeste** · Prefeitura de Porto Alegre do Norte · https://www.pciconcursos.com.br/noticias/prefeitura-de-porto-alegre-do-norte-mt-abre-selecao-para-agentes-de-saude
+- **PCI Centro-Oeste** · Prefeitura de São José dos Quatro Marcos · https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-dos-quatro-marcos-mt-prorroga-selecao-com-89-vagas
+- **PCI Centro-Oeste** · Prefeitura de Terra Nova do Norte · https://www.pciconcursos.com.br/noticias/prefeitura-de-terra-nova-do-norte-mt-retifica-processo-seletivo-com-38-vagas-e-cadastro-reserva
+- **DOU** · 31/12/2026 · <span class='highlight' style='background:#FFA;'>EDITAL</span> AGU/CSAGU Nº 1 - MATRIZ, DE 29 DE DEZEMBRO DE 2026 · Presidência da República/Advocacia-Geral da União · https://www.in.gov.br/web/dou/-/edital-agu/csagu-n-1-matriz-de-29-de-dezembro-de-2026-753678324
+- **DOU** · 31/12/2026 · <span class='highlight' style='background:#FFA;'>EDITAL</span> csagu Nº 1 - PFN, DE 29 DE DEZEMBRO DE 2026 · Presidência da República/Advocacia-Geral da União · https://www.in.gov.br/web/dou/-/edital-csagu-n-1-pfn-de-29-de-dezembro-de-2026-753678301
+- **DOU** · 31/12/2026 · <span class='highlight' style='background:#FFA;'>EDITAL</span> csagu Nº 1 - ADVOGADO da união, DE 29 DE dezembro DE 2026 · Presidência da República/Advocacia-Geral da União · https://www.in.gov.br/web/dou/-/edital-csagu-n-1-advogado-da-uniao-de-29-de-dezembro-de-2026-753678220
 
-
-Fontes que não responderam hoje: Diário municipal: HTTP Error 503: Service Unavailable
 
 Próximo passo: ler o edital e avaliar se a ICEAD tem condições de preparar o material (rotina semanal).
